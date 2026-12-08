@@ -1,33 +1,29 @@
 # Girls React Project
 
-A modern, responsive frontend application built with **React** and **Vite**, styled with **Tailwind CSS**.  
-This repository serves as a showcase of my frontend engineering skills: component design, state management, responsive layout, and automated deployment.
+A responsive frontend application built with **React**, **Vite**, and **Tailwind CSS**.  
+The project is designed to run locally and demonstrates component-based UI, responsive layout, and a clean Vite setup.
 
-**Live Demo:** https://mouazbrai.github.io/Girls-react-project/
+> **Status:** Local-only project. There is no live demo or public deployment.
+
+## Features
+
+- Responsive layout across mobile, tablet, and desktop
+- Reusable, composable React components
+- Fast development with Vite HMR
+- Utility-first styling with Tailwind CSS
 
 ## Tech Stack
 
 - **React** — Component-based UI
 - **Vite** — Build tool and dev server
 - **Tailwind CSS** — Utility-first styling
-- **GitHub Actions** — CI/CD pipeline
-- **GitHub Pages** — Hosting
 
-## Features
+## Requirements
 
-- Fully responsive layout across mobile, tablet, and desktop
-- Reusable, composable React components
-- Clean, modular project structure
-- Fast HMR (Hot Module Replacement) via Vite
-- Automated build and deployment through GitHub Actions
+- Node.js 18 or higher
+- npm
 
-## Getting Started
-
-### Prerequisites
-
-- Node.js 18+ and npm
-
-### Installation
+## Installation
 
 ```bash
 git clone https://github.com/mouazbrai/Girls-react-project.git
